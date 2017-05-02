@@ -1,0 +1,1 @@
+So you want to build something using the Olin API - awesome! Most of our documentation about endpoints can be found on [Read The Docs](http://olin-api.readthedocs.io/en/latest/).
