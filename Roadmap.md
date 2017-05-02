@@ -74,6 +74,8 @@ Explore
 
 Enable simple queries of Olin’s library resources.
 
+See https://github.com/DakotaNelson/bookbot and https://github.com/aloverso/loanbot
+
 **Status**
 
 Explore
